@@ -159,4 +159,4 @@ Borra la carpeta. No escribe en el registro ni deja servicios en ejecución.
 
 ---
 
-*Emulador de PS5 · Actualizado 2026-12-24 · Compartido bajo licencia MIT*
+*Emulador de PS5 · Actualizado 2026-12-25 · Compartido bajo licencia MIT*
